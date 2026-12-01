@@ -2,8 +2,22 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "professionalwebsite",
+    "title": "Grace Tompkins",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "Assistant Professor of Teaching\n\nEducation\n\nSchool 1\nSchool 2\nSchool 3"
+  },
+  {
+    "objectID": "additionalpages/hobbies.html",
+    "href": "additionalpages/hobbies.html",
+    "title": "Hobbies",
+    "section": "",
+    "text": "I like to craft and walk through the forest looking for banana slugs"
+  },
+  {
+    "objectID": "courses.html",
+    "href": "courses.html",
+    "title": "Courses",
+    "section": "",
+    "text": "Here are some courses I’ve taken at UBC:\n\nSTAT 545A\nSTAT 545B\nBIO 999"
   }
 ]
