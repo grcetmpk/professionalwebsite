@@ -12,10 +12,20 @@ website:
         text: " "
         icon: house-door-fill
       - courses.qmd
-      - href: additionalpages/hobbies.qmd
-        text: My Hobbies #change the title of hobbies.qmd on nav bar
+      - sidebar:hobbies
       - href: additionalpages/side-hustles.qmd
         text: Money Makers #change the title of hobbies.qmd on nav bar
+
+  sidebar:
+    - id: hobbies
+      title: "Hobbies"
+      style: "docked"
+      background: light
+      collapse-level: 2
+      contents: 
+        - additionalpages/knitting.qmd
+        - additionalpages/slugging.qmd
+
 
 format:
   html:

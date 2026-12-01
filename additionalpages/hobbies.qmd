@@ -1,8 +1,0 @@
----
-title: "Hobbies"
-format: html
----
-
-I like to craft and walk through the forest looking for banana slugs
-
-

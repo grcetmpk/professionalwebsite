@@ -7,17 +7,30 @@
     "text": "Assistant Professor of Teaching\n\nEducation\n\nSchool 1\nSchool 2\nSchool 3"
   },
   {
-    "objectID": "additionalpages/hobbies.html",
-    "href": "additionalpages/hobbies.html",
-    "title": "Hobbies",
-    "section": "",
-    "text": "I like to craft and walk through the forest looking for banana slugs"
-  },
-  {
     "objectID": "courses.html",
     "href": "courses.html",
     "title": "Courses",
     "section": "",
     "text": "Here are some courses I’ve taken at UBC:\n\nSTAT 545A\nSTAT 545B\nBIO 999"
+  },
+  {
+    "objectID": "additionalpages/knitting.html",
+    "href": "additionalpages/knitting.html",
+    "title": "knitting",
+    "section": "",
+    "text": "this is my knitting page",
+    "crumbs": [
+      "knitting"
+    ]
+  },
+  {
+    "objectID": "additionalpages/slugging.html",
+    "href": "additionalpages/slugging.html",
+    "title": "slugging",
+    "section": "",
+    "text": "this is my slug page",
+    "crumbs": [
+      "slugging"
+    ]
   }
 ]

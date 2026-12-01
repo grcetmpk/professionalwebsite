@@ -1,0 +1,6 @@
+---
+title: "slugging"
+format: html
+---
+
+this is my slug page 
